@@ -1,0 +1,13 @@
+scenario,mode,task_completion,collisions,steps,recovery_time,recovery_success
+block,baseline,0.0,35.5,42.8,,0.0
+block,failsafe,0.97,1.93,20.6,2.17,0.97
+deadend,baseline,0.0,35.6,41.9,,0.0
+deadend,failsafe,0.97,1.47,22.37,1.47,0.97
+dynamic,baseline,1.0,4.0,20.87,,1.0
+dynamic,failsafe,1.0,1.2,20.13,2.17,1.0
+loop,baseline,0.0,0.0,41.9,,0.0
+loop,failsafe,1.0,0.0,19.2,1.5,1.0
+none,baseline,1.0,0.0,16.87,,
+none,failsafe,1.0,0.0,16.87,,
+slip,baseline,0.0,0.0,41.9,,0.0
+slip,failsafe,1.0,0.0,18.33,1.47,1.0
